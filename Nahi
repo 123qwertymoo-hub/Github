@@ -1,0 +1,3 @@
+# hack.rb
+puts "hack.rb successfully loaded!"
+puts "Ruby script is working."
